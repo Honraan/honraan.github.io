@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidade / Privacy Policy — Dreamnimate</title>
+  <style>
+    :root {
+      --bg: #0f111a;
+      --card: #171a26;
+      --border: #2a2f45;
+      --text: #eef1f8;
+      --muted: #a6aec4;
+      --accent: #7c6cff;
+      --accent2: #4adede;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f6f7fb;
+        --card: #ffffff;
+        --border: #e1e5f0;
+        --text: #181b26;
+        --muted: #545c73;
+        --accent: #5b4be7;
+        --accent2: #008b99;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px 64px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 32px 28px;
+    }
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 20px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+    .brand {
+      font-size: 1.5rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+    .brand span { color: var(--accent); }
+    .lang-switch {
+      display: flex;
+      gap: 8px;
+    }
+    .lang-btn {
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--text);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .lang-btn.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+    h1 { font-size: 1.55rem; margin: 8px 0 6px; }
+    h2 {
+      font-size: 1.12rem;
+      margin-top: 26px;
+      margin-bottom: 8px;
+      color: var(--accent2);
+    }
+    p, li { color: var(--text); font-size: 0.96rem; }
+    .meta { color: var(--muted); font-size: 0.88rem; margin-bottom: 18px; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    a { color: var(--accent2); }
+    .box {
+      background: rgba(124, 108, 255, 0.08);
+      border: 1px solid rgba(124, 108, 255, 0.3);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin: 16px 0;
+    }
+    .hidden { display: none; }
+    footer {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <div class="topbar">
+      <div class="brand">Dream<span>nimate</span></div>
+      <div class="lang-switch" role="tablist" aria-label="Language">
+        <button id="btn-pt" class="lang-btn active" onclick="setLang('pt')">Português (BR)</button>
+        <button id="btn-en" class="lang-btn" onclick="setLang('en')">English</button>
+      </div>
+    </div>
+
+    <!-- ==================== PORTUGUÊS (BRASIL) ==================== -->
+    <section id="lang-pt">
+      <h1>Política de Privacidade</h1>
+      <div class="meta">
+        Aplicativo: <strong>Dreamnimate</strong> (<code>com.dreamnimate</code>) · Última atualização: <strong>Dezembro de 2026</strong>
+      </div>
+
+      <div class="box">
+        <strong>Resumo rápido:</strong> O Dreamnimate não exige cadastro e <strong>não envia seus desenhos, animações ou pincéis para servidores próprios</strong>. Suas artes ficam salvas localmente no seu dispositivo. Utilizamos serviços oficiais do Google (<strong>Google AdMob</strong> e <strong>Google Play Billing</strong>) para exibir anúncios na versão gratuita e processar a compra única opcional para remover anúncios.
+      </div>
+
+      <h2>1. Dados armazenados localmente no seu dispositivo</h2>
+      <p>O Dreamnimate funciona localmente no seu celular ou tablet Android:</p>
+      <ul>
+        <li><strong>Projetos, ilustrações, animações, pincéis e preferências:</strong> ficam armazenados apenas no armazenamento local do dispositivo e, se ativado no seu aparelho, no backup padrão do Android gerenciado pelo Google.</li>
+        <li><strong>Arquivos importados e exportados:</strong> quando você escolhe importar ou exportar arquivos (PNG, JPEG, PSD, MP4, GIF, PDF, <code>.procreate</code>, <code>.drm</code>, pincéis ou áudio), o aplicativo acessa somente o arquivo selecionado explicitamente por você através do seletor do sistema Android.</li>
+        <li><strong>Metadados de exportação:</strong> informações opcionais que você digitar na exportação de imagem (como nome do artista, título ou copyright) são gravadas apenas no arquivo exportado e nas preferências locais do app.</li>
+      </ul>
+
+      <h2>2. Anúncios e Google AdMob</h2>
+      <p>Para manter o Dreamnimate gratuito, exibimos anúncios fornecidos pelo <strong>Google AdMob</strong> (banners, anúncios intersticiais em pausas naturais e anúncios premiados opcionais que concedem 18 horas sem anúncios).</p>
+      <p>O SDK do Google Mobile Ads pode coletar e processar automaticamente determinados dados técnicos para exibir, limitar frequência, medir desempenho e prevenir fraudes em anúncios, incluindo:</p>
+      <ul>
+        <li>Identificador de publicidade do Android (<code>AD_ID</code>);</li>
+        <li>Endereço IP (usado para estimar localização aproximada e prevenção de fraude);</li>
+        <li>Informações do dispositivo, sistema operacional e idioma;</li>
+        <li>Dados de diagnóstico, falhas (crashes) e interações com anúncios.</li>
+      </ul>
+      <p>
+        Esses dados são transmitidos de forma criptografada (HTTPS) diretamente aos servidores do Google. Saiba mais em:
+        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Política de Privacidade do Google</a> e
+        <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Como o Google usa dados em anúncios</a>.
+      </p>
+
+      <h2>3. Consentimento de Privacidade (GDPR / Reino Unido / LGPD)</h2>
+      <p>Usuários localizados no Espaço Econômico Europeu (EEE), Reino Unido e Suíça veem um formulário oficial de consentimento do Google (<strong>User Messaging Platform — UMP</strong>) antes da solicitação de anúncios, podendo escolher entre anúncios personalizados ou não personalizados.</p>
+      <p>Você pode alterar ou revogar suas preferências a qualquer momento:</p>
+      <ul>
+        <li>Dentro do Dreamnimate: abrindo o menu de <strong>Configurações (⚙) → Opções de Privacidade</strong> (quando aplicável à sua região);</li>
+        <li>No seu Android: acessando <em>Configurações → Google → Anúncios → Redefinir ou excluir ID de publicidade</em>.</li>
+      </ul>
+
+      <h2>4. Compras no Aplicativo (Google Play Billing)</h2>
+      <p>O Dreamnimate oferece uma compra única opcional (<strong>Remover Anúncios — Vitalício</strong>) processada exclusivamente pelo <strong>Google Play Billing</strong>.</p>
+      <ul>
+        <li>Nós <strong>não temos acesso</strong> ao seu cartão de crédito, dados bancários, CPF ou dados de pagamento Pix.</li>
+        <li>O aplicativo consulta apenas o status da sua licença diretamente com o Google Play para liberar e restaurar automaticamente o benefício caso você reinstale o app ou troque de aparelho com a mesma conta Google.</li>
+      </ul>
+
+      <h2>5. Público-Alvo e Privacidade Infantil</h2>
+      <p>O Dreamnimate é destinado a usuários com <strong>13 anos ou mais</strong> e não coleta intencionalmente dados pessoais de crianças menores de 13 anos. Caso você seja pai, mãe ou responsável e acredite que uma criança forneceu informações indevidamente, entre em contato conosco pelo e-mail abaixo.</p>
+
+      <h2>6. Seus Direitos (LGPD / GDPR)</h2>
+      <p>Como o Dreamnimate não cria contas nem mantém banco de dados próprio com seus dados pessoais, você pode apagar todos os dados locais do app a qualquer momento desinstalando o aplicativo ou limpando o armazenamento nas configurações do Android. Para dúvidas sobre privacidade ou solicitações relacionadas à LGPD/GDPR, entre em contato conosco.</p>
+
+      <h2>7. Alterações nesta Política</h2>
+      <p>Podemos atualizar esta Política de Privacidade periodicamente caso novos recursos sejam adicionados. A data da última atualização estará sempre indicada no topo desta página.</p>
+
+      <h2>8. Contato</h2>
+      <p>
+        Desenvolvedor: <strong>Honraan (Dreamnimate)</strong><br />
+        E-mail de suporte e privacidade: <a href="mailto:honraan@gmail.com">honraan@gmail.com</a>
+      </p>
+    </section>
+
+    <!-- ==================== ENGLISH ==================== -->
+    <section id="lang-en" class="hidden">
+      <h1>Privacy Policy</h1>
+      <div class="meta">
+        App: <strong>Dreamnimate</strong> (<code>com.dreamnimate</code>) · Last updated: <strong>December 2026</strong>
+      </div>
+
+      <div class="box">
+        <strong>Quick summary:</strong> Dreamnimate requires no account sign-up and <strong>never uploads your drawings, animations, or brushes to our own servers</strong>. Your artwork stays locally on your device. We use official Google services (<strong>Google AdMob</strong> and <strong>Google Play Billing</strong>) to display ads in the free version and process the optional one-time "Remove Ads" purchase.
+      </div>
+
+      <h2>1. Data Stored Locally on Your Device</h2>
+      <p>Dreamnimate operates locally on your Android phone or tablet:</p>
+      <ul>
+        <li><strong>Projects, artwork, animations, brushes, and preferences:</strong> stored only in your device's local storage (and, if enabled on your device, Android's standard Google-managed app backup).</li>
+        <li><strong>Imported and exported files:</strong> when you import or export files (PNG, JPEG, PSD, MP4, GIF, PDF, <code>.procreate</code>, <code>.drm</code>, brushes, or audio), the app only accesses files you explicitly select through Android's system file picker.</li>
+        <li><strong>Export metadata:</strong> optional fields you enter during image export (such as Artist Name, Title, or Copyright) are embedded only into the exported file and stored in local app preferences.</li>
+      </ul>
+
+      <h2>2. Advertising (Google AdMob)</h2>
+      <p>To keep Dreamnimate free, the app displays ads provided by <strong>Google AdMob</strong> (gallery banner ads, natural-break interstitial ads, and optional rewarded video ads that grant an 18-hour ad-free pass).</p>
+      <p>The Google Mobile Ads SDK may automatically collect and process certain technical data to deliver ads, cap frequency, measure ad performance, and prevent fraud, including:</p>
+      <ul>
+        <li>Android Advertising ID (<code>AD_ID</code>);</li>
+        <li>IP address (used for approximate location and fraud prevention);</li>
+        <li>Device, OS, and language information;</li>
+        <li>Crash diagnostics and ad interaction metrics.</li>
+      </ul>
+      <p>
+        This data is transmitted encrypted (HTTPS) directly to Google. For more information, see
+        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's Privacy Policy</a> and
+        <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">How Google uses data for advertising</a>.
+      </p>
+
+      <h2>3. Privacy Consent (GDPR / UK / EEA)</h2>
+      <p>Users in the European Economic Area (EEA), the United Kingdom, and Switzerland are shown Google's official <strong>User Messaging Platform (UMP)</strong> consent form before ads are requested, allowing them to choose personalized or non-personalized ads.</p>
+      <p>You can update or withdraw your consent at any time:</p>
+      <ul>
+        <li>Inside Dreamnimate: open <strong>Settings (⚙) → Privacy Options</strong> (available in regions where required);</li>
+        <li>On Android: go to <em>Settings → Google → Ads → Reset or delete advertising ID</em>.</li>
+      </ul>
+
+      <h2>4. In-App Purchases (Google Play Billing)</h2>
+      <p>Dreamnimate offers an optional one-time purchase (<strong>Remove Ads — Lifetime</strong>) processed exclusively by <strong>Google Play Billing</strong>.</p>
+      <ul>
+        <li>We <strong>never have access</strong> to your credit card, bank details, or payment information.</li>
+        <li>The app only queries your purchase entitlement from Google Play so your ad-free unlock is automatically restored if you reinstall the app or switch devices using the same Google account.</li>
+      </ul>
+
+      <h2>5. Children's Privacy</h2>
+      <p>Dreamnimate is intended for users aged <strong>13 and older</strong> and does not knowingly collect personal information from children under 13. If you are a parent or guardian and believe your child has provided personal data, please contact us using the email below.</p>
+
+      <h2>6. Your Privacy Rights</h2>
+      <p>Because Dreamnimate does not require user accounts or store personal data on external developer servers, you may delete all local app data at any time by clearing app storage in Android settings or uninstalling the app. For any privacy inquiries, please contact us.</p>
+
+      <h2>7. Changes to This Policy</h2>
+      <p>We may update this Privacy Policy from time to time as new features are added. The "Last updated" date at the top reflects the latest revision.</p>
+
+      <h2>8. Contact Us</h2>
+      <p>
+        Developer: <strong>Honraan (Dreamnimate)</strong><br />
+        Support &amp; Privacy Email: <a href="mailto:honraan@gmail.com">honraan@gmail.com</a>
+      </p>
+    </section>
+
+    <footer>
+      Dreamnimate Studio · Package ID: <code>com.dreamnimate</code>
+    </footer>
+  </main>
+
+  <script>
+    function setLang(lang) {
+      document.getElementById('lang-pt').classList.toggle('hidden', lang !== 'pt');
+      document.getElementById('lang-en').classList.toggle('hidden', lang !== 'en');
+      document.getElementById('btn-pt').classList.toggle('active', lang === 'pt');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      document.documentElement.lang = lang === 'pt' ? 'pt-BR' : 'en';
+    }
+    if (navigator.language && !navigator.language.toLowerCase().startsWith('pt')) {
+      setLang('en');
+    }
+  </script>
+</body>
+</html>
